@@ -1,0 +1,46 @@
+#root {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.MuiContainer-root {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Smooth transitions for interactive elements */
+.MuiButton-root,
+.MuiTextField-root {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover effects for buttons */
+.MuiButton-contained:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Card hover effects */
+.MuiCard-root {
+  transition: transform 0.3s ease-in-out;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-4px);
+}
+
+/* Responsive chart container */
+.recharts-wrapper {
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .MuiTypography-h3 {
+    font-size: 2rem;
+  }
+  
+  .MuiTypography-h6 {
+    font-size: 1.1rem;
+  }
+}

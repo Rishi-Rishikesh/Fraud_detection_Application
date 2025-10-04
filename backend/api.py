@@ -36,17 +36,16 @@ except Exception as e:
     scaler = None
 
 class TransactionRequest(BaseModel):
-    transaction_amount: float
-    account_balance: float
-    risk_score: float
-    is_weekend: bool
-    transaction_time: str
-    device_type: str
-    location_match: bool
+    amount: float
+    oldbalanceOrg: float
+    newbalanceOrig: float
+    oldbalanceDest: float
+    newbalanceDest: float
+    type: str
 
 class TransactionResponse(BaseModel):
+    fraud_probability: float
     prediction: int
-    probability: float
     risk_level: str
     timestamp: str
 
